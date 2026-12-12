@@ -13,3 +13,5 @@ macOS Safari 网页扩展，可监测中国大陆的 iPhone 选购配置及香�
 每条规则使用独立的页面标识，观察结果按规则串行写入。插件核对具体配置页标题后，再读取可用的购物袋按钮或门店取货状态。官网结构变化或页面未提供足够证据时，库存可能显示未知。
 
 扩展代码位于 `safari-apple-hk-monitor/`，Xcode 使用工程内的共享资源副本。运行 `node --test tests/*.test.cjs` 检查配置匹配和库存判断。
+
+macOS 应用目标在 Xcode 编译资源后、签名前自动清理 `AppIcon.icns` 内各 PNG 的 EXIF，并回读校验。图标缺失、损坏或校验失败会中止构建。使用 Release 配置构建后，将生成的 `AS Monitor.app` 压缩即可。
