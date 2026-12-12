@@ -14,4 +14,16 @@ macOS Safari 网页扩展，可监测中国大陆的 iPhone 选购配置及香�
 
 扩展代码位于 `safari-apple-hk-monitor/`，Xcode 使用工程内的共享资源副本。运行 `node --test tests/*.test.cjs` 检查配置匹配和库存判断。
 
-macOS 应用目标在 Xcode 编译资源后、签名前自动清理 `AppIcon.icns` 内各 PNG 的 EXIF，并回读校验。图标缺失、损坏或校验失败会中止构建。使用 Release 配置构建后，将生成的 `AS Monitor.app` 压缩即可。
+macOS 应用目标在 Xcode 编译资源后、签名前自动清理 `AppIcon.icns` 内各 PNG 的 EXIF，并回读校验。图标缺失、损坏或校验失败会中止构建。
+
+## macOS 发布打包
+
+在仓库根目录执行：
+
+```sh
+"./ASMonitorReloadedXcode/AS Monitor/package-macos.sh"
+```
+
+脚本使用完整 Xcode 和临时签名构建 Release。主应用和 Safari 扩展均在签名前剥离调试符号。脚本检查 ZIP 中的文件名、内容及注释，拦截构建账户名、用户目录、临时路径、构建目录、调试文件和图标 EXIF，再解压检查两个可执行文件的调试引用及签名。任一步失败即退出；全部通过才输出 SHA-256 并替换 `build/AS-Monitor-v1.1-macOS.zip`。
+
+在其他账户或 CI 构建时，可用环境变量 `AS_MONITOR_PRIVATE_TERMS` 补充需要拦截的旧账户名或路径，每行一项。
