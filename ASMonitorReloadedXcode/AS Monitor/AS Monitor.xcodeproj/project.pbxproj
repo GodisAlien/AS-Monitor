@@ -1,0 +1,968 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA2AFA1D30553D2500354495 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2AFA1C30553D2500354495 /* AppDelegate.swift */; };
+		AA2AFA1F30553D2500354495 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2AFA1E30553D2500354495 /* SceneDelegate.swift */; };
+		AA2AFA2230553D2500354495 /* Base in Resources */ = {isa = PBXBuildFile; fileRef = AA2AFA2130553D2500354495 /* Base */; };
+		AA2AFA2530553D2500354495 /* Base in Resources */ = {isa = PBXBuildFile; fileRef = AA2AFA2430553D2500354495 /* Base */; };
+		AA2AFA2E30553D2500354495 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2AFA2D30553D2500354495 /* AppDelegate.swift */; };
+		AA2AFA3130553D2500354495 /* Base in Resources */ = {isa = PBXBuildFile; fileRef = AA2AFA3030553D2500354495 /* Base */; };
+		AA2AFA3930553D2500354495 /* AS Monitor Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = AA2AFA3830553D2500354495 /* AS Monitor Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		AA2AFA4330553D2500354495 /* AS Monitor Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = AA2AFA4230553D2500354495 /* AS Monitor Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		AA2AFA4930553D2500354495 /* Base in Resources */ = {isa = PBXBuildFile; fileRef = AA2AFA0D30553D2300354495 /* Base */; };
+		AA2AFA4A30553D2500354495 /* Base in Resources */ = {isa = PBXBuildFile; fileRef = AA2AFA0D30553D2300354495 /* Base */; };
+		AA2AFA4B30553D2500354495 /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = AA2AFA0E30553D2300354495 /* Icon.png */; };
+		AA2AFA4C30553D2500354495 /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = AA2AFA0E30553D2300354495 /* Icon.png */; };
+		AA2AFA4D30553D2500354495 /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = AA2AFA0F30553D2300354495 /* Style.css */; };
+		AA2AFA4E30553D2500354495 /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = AA2AFA0F30553D2300354495 /* Style.css */; };
+		AA2AFA4F30553D2500354495 /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = AA2AFA1030553D2300354495 /* Script.js */; };
+		AA2AFA5030553D2500354495 /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = AA2AFA1030553D2300354495 /* Script.js */; };
+		AA2AFA5130553D2500354495 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2AFA1130553D2300354495 /* ViewController.swift */; };
+		AA2AFA5230553D2500354495 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2AFA1130553D2300354495 /* ViewController.swift */; };
+		AA2AFA5330553D2500354495 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA2AFA1230553D2500354495 /* Assets.xcassets */; };
+		AA2AFA5430553D2500354495 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA2AFA1230553D2500354495 /* Assets.xcassets */; };
+		AA2AFA5530553D2500354495 /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2AFA1430553D2500354495 /* SafariWebExtensionHandler.swift */; };
+		AA2AFA5630553D2500354495 /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2AFA1430553D2500354495 /* SafariWebExtensionHandler.swift */; };
+		AA2AFA7030553D2500354495 /* popup.js in Resources */ = {isa = PBXBuildFile; fileRef = AA2AFA6830553D2500354495 /* popup.js */; };
+		AA2AFA7130553D2500354495 /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = AA2AFA6930553D2500354495 /* background.js */; };
+		AA2AFA7230553D2500354495 /* popup.html in Resources */ = {isa = PBXBuildFile; fileRef = AA2AFA6A30553D2500354495 /* popup.html */; };
+		AA2AFA7330553D2500354495 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = AA2AFA6B30553D2500354495 /* README.md */; };
+		AA2AFA7430553D2500354495 /* icons in Resources */ = {isa = PBXBuildFile; fileRef = AA2AFA6C30553D2500354495 /* icons */; };
+		AA2AFA7530553D2500354495 /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = AA2AFA6D30553D2500354495 /* manifest.json */; };
+		AA2AFA7630553D2500354495 /* popup.css in Resources */ = {isa = PBXBuildFile; fileRef = AA2AFA6E30553D2500354495 /* popup.css */; };
+		AA2AFA7730553D2500354495 /* content.js in Resources */ = {isa = PBXBuildFile; fileRef = AA2AFA6F30553D2500354495 /* content.js */; };
+		AA2AFA7830553D2500354495 /* popup.js in Resources */ = {isa = PBXBuildFile; fileRef = AA2AFA6830553D2500354495 /* popup.js */; };
+		AA2AFA7930553D2500354495 /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = AA2AFA6930553D2500354495 /* background.js */; };
+		AA2AFA7A30553D2500354495 /* popup.html in Resources */ = {isa = PBXBuildFile; fileRef = AA2AFA6A30553D2500354495 /* popup.html */; };
+		AA2AFA7B30553D2500354495 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = AA2AFA6B30553D2500354495 /* README.md */; };
+		AA2AFA7C30553D2500354495 /* icons in Resources */ = {isa = PBXBuildFile; fileRef = AA2AFA6C30553D2500354495 /* icons */; };
+		AA2AFA7D30553D2500354495 /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = AA2AFA6D30553D2500354495 /* manifest.json */; };
+		AA2AFA7E30553D2500354495 /* popup.css in Resources */ = {isa = PBXBuildFile; fileRef = AA2AFA6E30553D2500354495 /* popup.css */; };
+		AA2AFA7F30553D2500354495 /* content.js in Resources */ = {isa = PBXBuildFile; fileRef = AA2AFA6F30553D2500354495 /* content.js */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		AA2AFA3A30553D2500354495 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA2AFA0630553D2300354495 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AA2AFA3730553D2500354495;
+			remoteInfo = "AS Monitor Extension (iOS)";
+		};
+		AA2AFA4430553D2500354495 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA2AFA0630553D2300354495 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AA2AFA4130553D2500354495;
+			remoteInfo = "AS Monitor Extension (macOS)";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		AA2AFA5C30553D2500354495 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				AA2AFA3930553D2500354495 /* AS Monitor Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA2AFA6330553D2500354495 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				AA2AFA4330553D2500354495 /* AS Monitor Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		AA2AFA0D30553D2300354495 /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = Base; path = ../Base.lproj/Main.html; sourceTree = "<group>"; };
+		AA2AFA0E30553D2300354495 /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
+		AA2AFA0F30553D2300354495 /* Style.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = Style.css; sourceTree = "<group>"; };
+		AA2AFA1030553D2300354495 /* Script.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = Script.js; sourceTree = "<group>"; };
+		AA2AFA1130553D2300354495 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		AA2AFA1230553D2500354495 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AA2AFA1430553D2500354495 /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		AA2AFA1930553D2500354495 /* AS Monitor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "AS Monitor.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA2AFA1C30553D2500354495 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		AA2AFA1E30553D2500354495 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		AA2AFA2130553D2500354495 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		AA2AFA2430553D2500354495 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		AA2AFA2630553D2500354495 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA2AFA2B30553D2500354495 /* AS Monitor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "AS Monitor.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA2AFA2D30553D2500354495 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		AA2AFA3030553D2500354495 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		AA2AFA3230553D2500354495 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA2AFA3330553D2500354495 /* AS Monitor.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "AS Monitor.entitlements"; sourceTree = "<group>"; };
+		AA2AFA3830553D2500354495 /* AS Monitor Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "AS Monitor Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA2AFA3D30553D2500354495 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA2AFA4230553D2500354495 /* AS Monitor Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "AS Monitor Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA2AFA4730553D2500354495 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA2AFA4830553D2500354495 /* AS Monitor.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "AS Monitor.entitlements"; sourceTree = "<group>"; };
+		AA2AFA6830553D2500354495 /* popup.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = popup.js; path = Resources/popup.js; sourceTree = "<group>"; };
+		AA2AFA6930553D2500354495 /* background.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = background.js; path = Resources/background.js; sourceTree = "<group>"; };
+		AA2AFA6A30553D2500354495 /* popup.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = popup.html; path = Resources/popup.html; sourceTree = "<group>"; };
+		AA2AFA6B30553D2500354495 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; name = README.md; path = Resources/README.md; sourceTree = "<group>"; };
+		AA2AFA6C30553D2500354495 /* icons */ = {isa = PBXFileReference; lastKnownFileType = folder; name = icons; path = Resources/icons; sourceTree = "<group>"; };
+		AA2AFA6D30553D2500354495 /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = manifest.json; path = Resources/manifest.json; sourceTree = "<group>"; };
+		AA2AFA6E30553D2500354495 /* popup.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; name = popup.css; path = Resources/popup.css; sourceTree = "<group>"; };
+		AA2AFA6F30553D2500354495 /* content.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = content.js; path = Resources/content.js; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA2AFA1630553D2500354495 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA2AFA2830553D2500354495 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA2AFA3530553D2500354495 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA2AFA3F30553D2500354495 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA2AFA0530553D2300354495 = {
+			isa = PBXGroup;
+			children = (
+				AA2AFA0A30553D2300354495 /* Shared (App) */,
+				AA2AFA1330553D2500354495 /* Shared (Extension) */,
+				AA2AFA1B30553D2500354495 /* iOS (App) */,
+				AA2AFA2C30553D2500354495 /* macOS (App) */,
+				AA2AFA3C30553D2500354495 /* iOS (Extension) */,
+				AA2AFA4630553D2500354495 /* macOS (Extension) */,
+				AA2AFA1A30553D2500354495 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AA2AFA0A30553D2300354495 /* Shared (App) */ = {
+			isa = PBXGroup;
+			children = (
+				AA2AFA1130553D2300354495 /* ViewController.swift */,
+				AA2AFA1230553D2500354495 /* Assets.xcassets */,
+				AA2AFA0B30553D2300354495 /* Resources */,
+			);
+			path = "Shared (App)";
+			sourceTree = "<group>";
+		};
+		AA2AFA0B30553D2300354495 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				AA2AFA0C30553D2300354495 /* Main.html */,
+				AA2AFA0E30553D2300354495 /* Icon.png */,
+				AA2AFA0F30553D2300354495 /* Style.css */,
+				AA2AFA1030553D2300354495 /* Script.js */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		AA2AFA1330553D2500354495 /* Shared (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				AA2AFA6730553D2500354495 /* Resources */,
+				AA2AFA1430553D2500354495 /* SafariWebExtensionHandler.swift */,
+			);
+			path = "Shared (Extension)";
+			sourceTree = "<group>";
+		};
+		AA2AFA1A30553D2500354495 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA2AFA1930553D2500354495 /* AS Monitor.app */,
+				AA2AFA2B30553D2500354495 /* AS Monitor.app */,
+				AA2AFA3830553D2500354495 /* AS Monitor Extension.appex */,
+				AA2AFA4230553D2500354495 /* AS Monitor Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AA2AFA1B30553D2500354495 /* iOS (App) */ = {
+			isa = PBXGroup;
+			children = (
+				AA2AFA1C30553D2500354495 /* AppDelegate.swift */,
+				AA2AFA1E30553D2500354495 /* SceneDelegate.swift */,
+				AA2AFA2030553D2500354495 /* LaunchScreen.storyboard */,
+				AA2AFA2330553D2500354495 /* Main.storyboard */,
+				AA2AFA2630553D2500354495 /* Info.plist */,
+			);
+			path = "iOS (App)";
+			sourceTree = "<group>";
+		};
+		AA2AFA2C30553D2500354495 /* macOS (App) */ = {
+			isa = PBXGroup;
+			children = (
+				AA2AFA2D30553D2500354495 /* AppDelegate.swift */,
+				AA2AFA2F30553D2500354495 /* Main.storyboard */,
+				AA2AFA3230553D2500354495 /* Info.plist */,
+				AA2AFA3330553D2500354495 /* AS Monitor.entitlements */,
+			);
+			path = "macOS (App)";
+			sourceTree = "<group>";
+		};
+		AA2AFA3C30553D2500354495 /* iOS (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				AA2AFA3D30553D2500354495 /* Info.plist */,
+			);
+			path = "iOS (Extension)";
+			sourceTree = "<group>";
+		};
+		AA2AFA4630553D2500354495 /* macOS (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				AA2AFA4730553D2500354495 /* Info.plist */,
+				AA2AFA4830553D2500354495 /* AS Monitor.entitlements */,
+			);
+			path = "macOS (Extension)";
+			sourceTree = "<group>";
+		};
+		AA2AFA6730553D2500354495 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				AA2AFA6830553D2500354495 /* popup.js */,
+				AA2AFA6930553D2500354495 /* background.js */,
+				AA2AFA6A30553D2500354495 /* popup.html */,
+				AA2AFA6B30553D2500354495 /* README.md */,
+				AA2AFA6C30553D2500354495 /* icons */,
+				AA2AFA6D30553D2500354495 /* manifest.json */,
+				AA2AFA6E30553D2500354495 /* popup.css */,
+				AA2AFA6F30553D2500354495 /* content.js */,
+			);
+			name = Resources;
+			path = "Shared (Extension)";
+			sourceTree = SOURCE_ROOT;
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AA2AFA1830553D2500354495 /* AS Monitor (iOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA2AFA5D30553D2500354495 /* Build configuration list for PBXNativeTarget "AS Monitor (iOS)" */;
+			buildPhases = (
+				AA2AFA1530553D2500354495 /* Sources */,
+				AA2AFA1630553D2500354495 /* Frameworks */,
+				AA2AFA1730553D2500354495 /* Resources */,
+				AA2AFA5C30553D2500354495 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AA2AFA3B30553D2500354495 /* PBXTargetDependency */,
+			);
+			name = "AS Monitor (iOS)";
+			productName = "AS Monitor (iOS)";
+			productReference = AA2AFA1930553D2500354495 /* AS Monitor.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AA2AFA2A30553D2500354495 /* AS Monitor (macOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA2AFA6430553D2500354495 /* Build configuration list for PBXNativeTarget "AS Monitor (macOS)" */;
+			buildPhases = (
+				AA2AFA2730553D2500354495 /* Sources */,
+				AA2AFA2830553D2500354495 /* Frameworks */,
+				AA2AFA2930553D2500354495 /* Resources */,
+				AA2AFA6330553D2500354495 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AA2AFA4530553D2500354495 /* PBXTargetDependency */,
+			);
+			name = "AS Monitor (macOS)";
+			productName = "AS Monitor (macOS)";
+			productReference = AA2AFA2B30553D2500354495 /* AS Monitor.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AA2AFA3730553D2500354495 /* AS Monitor Extension (iOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA2AFA5930553D2500354495 /* Build configuration list for PBXNativeTarget "AS Monitor Extension (iOS)" */;
+			buildPhases = (
+				AA2AFA3430553D2500354495 /* Sources */,
+				AA2AFA3530553D2500354495 /* Frameworks */,
+				AA2AFA3630553D2500354495 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "AS Monitor Extension (iOS)";
+			productName = "AS Monitor Extension (iOS)";
+			productReference = AA2AFA3830553D2500354495 /* AS Monitor Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		AA2AFA4130553D2500354495 /* AS Monitor Extension (macOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA2AFA6030553D2500354495 /* Build configuration list for PBXNativeTarget "AS Monitor Extension (macOS)" */;
+			buildPhases = (
+				AA2AFA3E30553D2500354495 /* Sources */,
+				AA2AFA3F30553D2500354495 /* Frameworks */,
+				AA2AFA4030553D2500354495 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "AS Monitor Extension (macOS)";
+			productName = "AS Monitor Extension (macOS)";
+			productReference = AA2AFA4230553D2500354495 /* AS Monitor Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA2AFA0630553D2300354495 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					AA2AFA1830553D2500354495 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					AA2AFA2A30553D2500354495 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					AA2AFA3730553D2500354495 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					AA2AFA4130553D2500354495 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = AA2AFA0930553D2300354495 /* Build configuration list for PBXProject "AS Monitor" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AA2AFA0530553D2300354495;
+			productRefGroup = AA2AFA1A30553D2500354495 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA2AFA1830553D2500354495 /* AS Monitor (iOS) */,
+				AA2AFA2A30553D2500354495 /* AS Monitor (macOS) */,
+				AA2AFA3730553D2500354495 /* AS Monitor Extension (iOS) */,
+				AA2AFA4130553D2500354495 /* AS Monitor Extension (macOS) */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AA2AFA1730553D2500354495 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA2AFA4B30553D2500354495 /* Icon.png in Resources */,
+				AA2AFA2230553D2500354495 /* Base in Resources */,
+				AA2AFA4930553D2500354495 /* Base in Resources */,
+				AA2AFA4F30553D2500354495 /* Script.js in Resources */,
+				AA2AFA5330553D2500354495 /* Assets.xcassets in Resources */,
+				AA2AFA2530553D2500354495 /* Base in Resources */,
+				AA2AFA4D30553D2500354495 /* Style.css in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA2AFA2930553D2500354495 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA2AFA4C30553D2500354495 /* Icon.png in Resources */,
+				AA2AFA4E30553D2500354495 /* Style.css in Resources */,
+				AA2AFA3130553D2500354495 /* Base in Resources */,
+				AA2AFA5030553D2500354495 /* Script.js in Resources */,
+				AA2AFA5430553D2500354495 /* Assets.xcassets in Resources */,
+				AA2AFA4A30553D2500354495 /* Base in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA2AFA3630553D2500354495 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA2AFA7F30553D2500354495 /* content.js in Resources */,
+				AA2AFA7930553D2500354495 /* background.js in Resources */,
+				AA2AFA7E30553D2500354495 /* popup.css in Resources */,
+				AA2AFA7A30553D2500354495 /* popup.html in Resources */,
+				AA2AFA7B30553D2500354495 /* README.md in Resources */,
+				AA2AFA7C30553D2500354495 /* icons in Resources */,
+				AA2AFA7D30553D2500354495 /* manifest.json in Resources */,
+				AA2AFA7830553D2500354495 /* popup.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA2AFA4030553D2500354495 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA2AFA7730553D2500354495 /* content.js in Resources */,
+				AA2AFA7130553D2500354495 /* background.js in Resources */,
+				AA2AFA7630553D2500354495 /* popup.css in Resources */,
+				AA2AFA7230553D2500354495 /* popup.html in Resources */,
+				AA2AFA7330553D2500354495 /* README.md in Resources */,
+				AA2AFA7430553D2500354495 /* icons in Resources */,
+				AA2AFA7530553D2500354495 /* manifest.json in Resources */,
+				AA2AFA7030553D2500354495 /* popup.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AA2AFA1530553D2500354495 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA2AFA5130553D2500354495 /* ViewController.swift in Sources */,
+				AA2AFA1D30553D2500354495 /* AppDelegate.swift in Sources */,
+				AA2AFA1F30553D2500354495 /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA2AFA2730553D2500354495 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA2AFA5230553D2500354495 /* ViewController.swift in Sources */,
+				AA2AFA2E30553D2500354495 /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA2AFA3430553D2500354495 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA2AFA5530553D2500354495 /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA2AFA3E30553D2500354495 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA2AFA5630553D2500354495 /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AA2AFA3B30553D2500354495 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AA2AFA3730553D2500354495 /* AS Monitor Extension (iOS) */;
+			targetProxy = AA2AFA3A30553D2500354495 /* PBXContainerItemProxy */;
+		};
+		AA2AFA4530553D2500354495 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AA2AFA4130553D2500354495 /* AS Monitor Extension (macOS) */;
+			targetProxy = AA2AFA4430553D2500354495 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		AA2AFA0C30553D2300354495 /* Main.html */ = {
+			isa = PBXVariantGroup;
+			children = (
+				AA2AFA0D30553D2300354495 /* Base */,
+			);
+			name = Main.html;
+			sourceTree = "<group>";
+		};
+		AA2AFA2030553D2500354495 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				AA2AFA2130553D2500354495 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		AA2AFA2330553D2500354495 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				AA2AFA2430553D2500354495 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		AA2AFA2F30553D2500354495 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				AA2AFA3030553D2500354495 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		AA2AFA5730553D2500354495 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AA2AFA5830553D2500354495 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		AA2AFA5A30553D2500354495 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "AS Monitor";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.asmonitor.AS-Monitor.Extension";
+				PRODUCT_NAME = "AS Monitor Extension";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AA2AFA5B30553D2500354495 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "AS Monitor";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.asmonitor.AS-Monitor.Extension";
+				PRODUCT_NAME = "AS Monitor Extension";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AA2AFA5E30553D2500354495 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "AS Monitor";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.asmonitor.AS-Monitor";
+				PRODUCT_NAME = "AS Monitor";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AA2AFA5F30553D2500354495 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "AS Monitor";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.asmonitor.AS-Monitor";
+				PRODUCT_NAME = "AS Monitor";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AA2AFA6130553D2500354495 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "macOS (Extension)/AS Monitor.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "AS Monitor";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.1;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.asmonitor.AS-Monitor.Extension";
+				PRODUCT_NAME = "AS Monitor Extension";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AA2AFA6230553D2500354495 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "macOS (Extension)/AS Monitor.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "AS Monitor";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.1;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.asmonitor.AS-Monitor.Extension";
+				PRODUCT_NAME = "AS Monitor Extension";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		AA2AFA6530553D2500354495 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "macOS (App)/AS Monitor.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "AS Monitor";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.1;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.asmonitor.AS-Monitor";
+				PRODUCT_NAME = "AS Monitor";
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AA2AFA6630553D2500354495 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "macOS (App)/AS Monitor.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "AS Monitor";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.1;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.asmonitor.AS-Monitor";
+				PRODUCT_NAME = "AS Monitor";
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AA2AFA0930553D2300354495 /* Build configuration list for PBXProject "AS Monitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA2AFA5730553D2500354495 /* Debug */,
+				AA2AFA5830553D2500354495 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA2AFA5930553D2500354495 /* Build configuration list for PBXNativeTarget "AS Monitor Extension (iOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA2AFA5A30553D2500354495 /* Debug */,
+				AA2AFA5B30553D2500354495 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA2AFA5D30553D2500354495 /* Build configuration list for PBXNativeTarget "AS Monitor (iOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA2AFA5E30553D2500354495 /* Debug */,
+				AA2AFA5F30553D2500354495 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA2AFA6030553D2500354495 /* Build configuration list for PBXNativeTarget "AS Monitor Extension (macOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA2AFA6130553D2500354495 /* Debug */,
+				AA2AFA6230553D2500354495 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA2AFA6430553D2500354495 /* Build configuration list for PBXNativeTarget "AS Monitor (macOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA2AFA6530553D2500354495 /* Debug */,
+				AA2AFA6630553D2500354495 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AA2AFA0630553D2300354495 /* Project object */;
+}

@@ -1,0 +1,12 @@
+/*
+!/.gitignore
+!/README.md
+!/ASMonitorReloadedXcode/
+!/safari-apple-hk-monitor/
+!/tests/
+.DS_Store
+xcuserdata/
+*.xcuserstate
+*.p12
+*.mobileprovision
+*.provisionprofile

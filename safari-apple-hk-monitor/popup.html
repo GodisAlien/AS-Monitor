@@ -1,0 +1,25 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AS Monitor</title><link rel="stylesheet" href="popup.css"></head><body><main>
+  <header class="hero">
+    <div class="brand-row"><div class="brand-mark"><img src="icons/as-mark.png" alt="AS"></div><div><span class="eyebrow">APPLE STORE WATCH</span><strong>AS Monitor</strong></div><span id="watchState" class="state-pill">就绪</span></div>
+    <h1 id="title">购买监测</h1><p id="intro">命中后由你确认加入购物袋与付款。</p>
+  </header>
+  <section class="config-card">
+    <div class="section-heading"><div><span id="configEyebrow" class="section-kicker">配置</span><h2 id="addHeading">添加监听型号</h2></div></div>
+    <p id="configHint" class="section-hint">选好配置后，一键加入监听列表。</p>
+    <div class="field-grid">
+      <label id="regionLabel"><span class="field-name">购买地区</span><select id="region"><option value="cn">中国大陆</option><option value="hk">中國香港</option></select></label>
+      <label id="modelLabel"><span class="field-name">型号</span><select id="model"><option>iPhone 18 Pro</option><option>iPhone 18 Pro Max</option></select></label>
+    </div>
+    <div class="split"><label id="capacityLabel"><span class="field-name">容量</span><select id="capacity"><option selected>256GB</option><option>512GB</option><option>1TB</option><option>2TB</option></select></label><label id="colorLabel"><span class="field-name">颜色</span><select id="color"></select></label></div>
+    <button id="add" class="primary"><span>＋</span> 添加到监听列表</button>
+  </section>
+  <section class="watch-section"><div class="section-heading compact"><div><span id="listEyebrow" class="section-kicker">我的规则</span><h2 id="listHeading">监听列表</h2></div><span id="count" class="count-pill"></span></div><div id="watchList" class="watch-list"></div></section>
+  <section class="history-section"><div class="section-heading compact"><div><span id="historyEyebrow" class="section-kicker">快捷复用</span><h2 id="historyHeading">最近监听</h2></div><button id="clearRecent" class="clear-recent">一键清除</button></div><div id="recentList" class="recent-list"></div></section>
+  <section class="controls">
+    <div class="section-heading compact"><div><span id="rulesEyebrow" class="section-kicker">自动化</span><strong id="rulesHeading">监听规则</strong></div></div>
+    <label id="frequencyLabel"><span class="field-name">刷新频率</span><select id="intervalSeconds"><option value="10">每 10 秒，最多连续刷新 10 次</option><option value="180" selected>每 3 分钟（后台监测）</option></select></label>
+    <div class="button-row"><button id="start" class="primary">开始监听</button><button id="pause" class="secondary">暂停</button></div>
+    <p id="result" aria-live="polite"></p>
+  </section>
+  <section id="matched" hidden class="matched"><div class="matched-head"><span class="match-icon">📱</span><div><span id="matchEyebrow" class="section-kicker">库存状态</span><strong id="matchedTitle">等待官方页面检查</strong></div></div><div id="matchedList" class="matched-list"></div></section>
+</main><script src="popup.js"></script></body></html>
